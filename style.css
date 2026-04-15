@@ -1,0 +1,49 @@
+body {
+    display: flex;
+    font-family: Arial;
+    margin: 0;
+}
+
+.sidebar {
+    width: 220px;
+    background: #0f172a;
+    color: white;
+    height: 100vh;
+    padding: 20px;
+}
+
+.sidebar a {
+    display: block;
+    color: #cbd5f5;
+    margin: 10px 0;
+    text-decoration: none;
+}
+
+.main {
+    flex: 1;
+    padding: 20px;
+    background: #f1f5f9;
+}
+
+table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+}
+
+th {
+    background: #14b8a6;
+    color: white;
+}
+
+td, th {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+button {
+    padding: 8px;
+    background: teal;
+    color: white;
+    border: none;
+}
